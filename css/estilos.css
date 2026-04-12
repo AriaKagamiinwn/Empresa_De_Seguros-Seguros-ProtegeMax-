@@ -1,0 +1,391 @@
+.banner-principal {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.banner-principal img {
+    width: 100%;
+    height: 300px;
+    background-color: #ddd;
+}
+
+.presentacion-empresa {
+    overflow: hidden;
+    padding: 20px 0;
+    border-top: 2px solid #eee;
+}
+
+.caja-gerente {
+    float: left;
+    width: 35%;
+    text-align: center;
+    padding: 10px;
+}
+
+.caja-gerente img {
+    width: 180px;
+    height: 200px;
+    border: 2px solid #003366;
+    margin-bottom: 10px;
+    background-color: #f0f0f0;
+}
+
+.caja-gerente .texto-debajo {
+    font-size: 12px;
+    color: #666;
+    font-style: italic;
+}
+
+.caja-datos {
+    float: left;
+    width: 60%;
+    margin-left: 5%;
+    padding-top: 20px;
+}
+
+.caja-datos p {
+    font-size: 16px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 5px;
+}
+
+.caja-datos strong {
+    color: #003366;
+    margin-right: 10px;
+}
+
+@media screen and (max-width: 768px) {
+    .caja-gerente, .caja-datos {
+        float: none;
+        width: 100%;
+        margin-left: 0;
+    }
+    
+    .caja-gerente img {
+        width: 150px;
+        height: 180px;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+#cabecera {
+    background-color: #003366;
+    color: white;
+    padding: 20px 0;
+}
+
+#cabecera .contenedor::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.logo-titulo {
+    float: left;
+}
+
+.logo {
+    width: 80px;
+    float: left;
+    margin-right: 15px;
+}
+
+#cabecera h1 {
+    float: left;
+    line-height: 80px;
+    font-size: 28px;
+}
+
+.enlaces-header {
+    float: right;
+    line-height: 80px;
+}
+
+.enlaces-header a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    padding: 8px 15px;
+    background-color: #0055a5;
+    border-radius: 5px;
+}
+
+.enlaces-header a:hover {
+    background-color: #0077cc;
+}
+
+#menu-principal {
+    background-color: #0055a5;
+    overflow: hidden; 
+}
+
+#menu-principal a {
+    color: white;
+    text-decoration: none;
+    float: left;
+    padding: 15px 20px;
+    display: block;
+}
+
+#menu-principal a:hover {
+    background-color: #003366;
+}
+
+.contenido-principal {
+    background-color: white;
+    padding: 30px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.articulo-imagen img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.contenido-principal h2 {
+    margin-bottom: 20px;
+    color: #003366;
+    border-bottom: 2px solid #0055a5;
+    padding-bottom: 10px;
+}
+
+.seccion-cajas {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.caja {
+    width: 48%;
+    float: left;
+    background-color: white;
+    padding: 20px;
+    margin: 1%;
+    border-left: 5px solid #0055a5;
+}
+
+.caja h3 {
+    color: #003366;
+    margin-bottom: 10px;
+}
+
+.formulario-login {
+    background-color: white;
+    padding: 40px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    max-width: 500px;
+    border-radius: 8px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.formulario-login h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #003366;
+}
+
+.formulario-login label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.formulario-login input[type="text"],
+.formulario-login input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.formulario-login input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #0055a5;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.formulario-login input[type="submit"]:hover {
+    background-color: #003366;
+}
+
+.galeria {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.galeria h2 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 20px;
+}
+
+.contenedor-productos {
+    overflow: hidden; /* Clearfix para los productos flotantes */
+}
+
+.producto {
+    width: 31%; /* 3 productos por fila */
+    float: left; /* Alineación con float */
+    background-color: white;
+    margin: 1%; /* Margen entre productos */
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd; /* Borde simple */
+}
+
+.producto img {
+    width: 100%;
+    height: 150px; /* Altura fija como en ejercicios básicos */
+    /* Sin object-fit, la imagen se adaptará o deformará según la foto, 
+       pero es lo más seguro para no usar propiedades avanzadas */
+}
+
+.producto h3 {
+    font-size: 18px;
+    color: #0055a5;
+    margin-bottom: 10px;
+}
+
+.producto .precio {
+    font-weight: bold;
+    color: #28a745;
+    font-size: 16px;
+}
+
+.producto .descripcion {
+    font-size: 14px;
+    margin: 10px 0;
+    text-align: left;
+}
+
+.producto input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+#pie-pagina {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    clear: both;
+}
+
+@media screen and (max-width: 768px) {
+    .logo-titulo {
+        float: none;
+        text-align: center;
+        width: 100%;
+    }
+    
+    .logo {
+        float: none;
+        display: inline-block;
+    }
+
+    #cabecera h1 {
+        float: none;
+        display: block;
+        line-height: normal;
+        margin-top: 10px;
+    }
+
+    .enlaces-header {
+        float: none;
+        text-align: center;
+        line-height: normal;
+        margin-top: 15px;
+    }
+
+    #menu-principal a {
+        float: none;
+        display: inline-block;
+        width: 100%;
+        text-align: center;
+    }
+
+    .caja {
+        width: 100%;
+        float: none;
+        margin: 0 0 15px 0;
+    }
+
+    .producto {
+        width: 100%;
+        float: none;
+        margin-bottom: 20px;
+    }
+    
+    .articulo-imagen img {
+        height: auto;
+    }
+}
+
+.imagen-empresa-contenedor {
+    clear: both;
+    width: 100%;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.recuadro-imagen {
+    display: inline-block;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+}
+
+.recuadro-imagen img {
+    width: 500px;
+    height: 300px;
+    display: block;
+    margin: 0 auto;
+    background-color: #f0f0f0;
+}
+
+.recuadro-imagen .texto-debajo {
+    font-size: 12px;
+    color: #666;
+    font-style: italic;
+    margin-top: 8px;
+    text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+    .recuadro-imagen img {
+        width: 100%;
+        height: auto;
+    }
+}
