@@ -5,7 +5,7 @@
 
 .banner-principal img {
     width: 100%;
-    height: 300px;
+    height: auto;
     background-color: #ddd;
 }
 
@@ -17,7 +17,7 @@
 
 .caja-gerente {
     float: left;
-    width: 35%;
+    width: auto;
     text-align: center;
     padding: 10px;
 }
@@ -249,24 +249,22 @@ body {
 }
 
 .contenedor-productos {
-    overflow: hidden; /* Clearfix para los productos flotantes */
+    overflow: hidden;
 }
 
 .producto {
-    width: 31%; /* 3 productos por fila */
-    float: left; /* Alineación con float */
+    width: 31%;
+    float: left;
     background-color: white;
-    margin: 1%; /* Margen entre productos */
+    margin: 1%;
     padding: 15px;
     text-align: center;
-    border: 1px solid #ddd; /* Borde simple */
+    border: 1px solid #ddd;
 }
 
 .producto img {
     width: 100%;
-    height: 150px; /* Altura fija como en ejercicios básicos */
-    /* Sin object-fit, la imagen se adaptará o deformará según la foto, 
-       pero es lo más seguro para no usar propiedades avanzadas */
+    height: 150px;
 }
 
 .producto h3 {
