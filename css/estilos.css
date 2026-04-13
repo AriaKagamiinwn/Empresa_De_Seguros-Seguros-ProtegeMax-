@@ -25,7 +25,7 @@
 .caja-gerente img {
     width: 180px;
     height: 200px;
-    border: 2px solid #003366;
+    border: 2px solid #006E77;
     margin-bottom: 10px;
     background-color: #f0f0f0;
 }
@@ -52,7 +52,7 @@
 }
 
 .caja-datos strong {
-    color: #003366;
+    color: #006E77;
     margin-right: 10px;
 }
 
@@ -77,7 +77,7 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #f4f4f4;
+    background-color: #E0F7FA;
     color: #333;
 }
 
@@ -89,7 +89,7 @@ body {
 }
 
 #cabecera {
-    background-color: #003366;
+    background-color: #006E77;
     color: white;
     padding: 20px 0;
 }
@@ -126,16 +126,16 @@ body {
     text-decoration: none;
     margin-left: 15px;
     padding: 8px 15px;
-    background-color: #0055a5;
+    background-color: #39C5BB;
     border-radius: 5px;
 }
 
 .enlaces-header a:hover {
-    background-color: #0077cc;
+    background-color: #FF69B4;
 }
 
 #menu-principal {
-    background-color: #0055a5;
+    background-color: #39C5BB;
     overflow: hidden; 
 }
 
@@ -148,7 +148,7 @@ body {
 }
 
 #menu-principal a:hover {
-    background-color: #003366;
+    background-color: #006E77;
 }
 
 .contenido-principal {
@@ -166,8 +166,8 @@ body {
 
 .contenido-principal h2 {
     margin-bottom: 20px;
-    color: #003366;
-    border-bottom: 2px solid #0055a5;
+    color: #006E77;
+    border-bottom: 2px solid #39C5BB;
     padding-bottom: 10px;
 }
 
@@ -183,11 +183,11 @@ body {
     background-color: white;
     padding: 20px;
     margin: 1%;
-    border-left: 5px solid #0055a5;
+    border-left: 5px solid #39C5BB;
 }
 
 .caja h3 {
-    color: #003366;
+    color: #006E77;
     margin-bottom: 10px;
 }
 
@@ -205,7 +205,7 @@ body {
 .formulario-login h2 {
     text-align: center;
     margin-bottom: 30px;
-    color: #003366;
+    color: #006E77;
 }
 
 .formulario-login label {
@@ -226,7 +226,7 @@ body {
 .formulario-login input[type="submit"] {
     width: 100%;
     padding: 12px;
-    background-color: #0055a5;
+    background-color: #39C5BB;
     color: white;
     border: none;
     cursor: pointer;
@@ -234,7 +234,7 @@ body {
 }
 
 .formulario-login input[type="submit"]:hover {
-    background-color: #003366;
+    background-color: #FF69B4;
 }
 
 .galeria {
@@ -244,7 +244,7 @@ body {
 
 .galeria h2 {
     text-align: center;
-    color: #003366;
+    color: #006E77;
     margin-bottom: 20px;
 }
 
@@ -269,13 +269,13 @@ body {
 
 .producto h3 {
     font-size: 18px;
-    color: #0055a5;
+    color: #39C5BB;
     margin-bottom: 10px;
 }
 
 .producto .precio {
     font-weight: bold;
-    color: #28a745;
+    color: #FF69B4;
     font-size: 16px;
 }
 
@@ -293,7 +293,7 @@ body {
 }
 
 #pie-pagina {
-    background-color: #333;
+    background-color: #222;
     color: white;
     text-align: center;
     padding: 20px;
@@ -361,7 +361,7 @@ body {
 .recuadro-imagen {
     display: inline-block;
     padding: 10px;
-    border: 1px solid #ccc;
+    border: 1px solid #39C5BB;
     background-color: #fff;
 }
 
